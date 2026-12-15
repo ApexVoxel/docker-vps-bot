@@ -1,0 +1,57 @@
+PROPRIETARY SOFTWARE LICENSE AGREEMENT
+Copyright (c) 2026 [YOUR NAME]
+All Rights Reserved.
+
+This software and its source code (the "Software") are the exclusive
+property of [YOUR NAME] ("Owner").
+
+1. NO LICENSE GRANTED
+   No license, right, or permission is granted to any person to use,
+   copy, modify, merge, publish, distribute, sublicense, sell, rent,
+   lease, or otherwise exploit the Software, in whole or in part, in
+   any form or by any means, without the prior written permission of
+   the Owner.
+
+2. PROHIBITED ACTIONS
+   Without the Owner's prior written permission, you may NOT:
+   a) Copy, reproduce, or duplicate the Software.
+   b) Modify, adapt, translate, or create derivative works.
+   c) Distribute, publish, share, or transfer the Software.
+   d) Sell, resell, rent, lease, or sublicense the Software.
+   e) Reverse engineer, decompile, or disassemble the Software.
+   f) Remove, alter, or obscure any copyright notice.
+   g) Use the Software for commercial purposes.
+   h) Claim ownership of the Software or any part of it.
+
+3. OWNERSHIP
+   The Software is licensed, not sold. The Owner retains all
+   intellectual property rights, title, and interest in the Software,
+   including all copyrights, trademarks, and trade secrets.
+
+4. ENFORCEMENT
+   Any unauthorized use, copying, or distribution of the Software
+   is a violation of this License and applicable copyright laws.
+   The Owner reserves the right to pursue all available legal
+   remedies, including injunctive relief and damages.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED. THE OWNER IS NOT LIABLE FOR ANY DAMAGES
+   ARISING FROM THE USE OF THE SOFTWARE.
+
+6. TERMINATION
+   Any violation of this License immediately terminates any
+   permission granted (if any) and requires you to destroy all
+   copies of the Software in your possession.
+
+7. GOVERNING LAW
+   This License is governed by the laws of India. Any disputes
+   shall be subject to the exclusive jurisdiction of the courts
+   of [YOUR CITY], India.
+
+For licensing inquiries or permission requests, contact:
+[YOUR EMAIL]
+
+[YOUR NAME]
+[YOUR CITY, INDIA]
+Date: 2026
