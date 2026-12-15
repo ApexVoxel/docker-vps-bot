@@ -1,14 +1,6 @@
-
----
-
-## 📁 File 3: `bot.py` ki top pe ye header add karo
-
-Apni `bot.py` file ke **sabse upar** (imports se pehle) ye paste kar do:
-
-```python
 """
 Docker VPS Deploy Discord Bot
-Copyright (c) 2026 [YOUR NAME]. All Rights Reserved.
+Copyright (c) 2026 [RudraPatel]. All Rights Reserved.
 
 This file is proprietary and confidential. Unauthorized copying,
 modification, or distribution of this file, via any medium, is
