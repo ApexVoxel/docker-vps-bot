@@ -8,7 +8,7 @@
 set -euo pipefail
 
 # ─── EDIT THIS BEFORE UPLOADING TO GITHUB ─────────────────────
-GITHUB_USER="mrboombhaskit"
+GITHUB_USER="ApexVoxel"
 GITHUB_REPO="docker-vps-bot"
 GITHUB_BRANCH="main"
 # ──────────────────────────────────────────────────────────────
